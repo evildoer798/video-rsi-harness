@@ -1,0 +1,132 @@
+[
+  {
+    "name": "compact",
+    "target": 24,
+    "edits": [
+      -126,
+      -67,
+      152,
+      92
+    ],
+    "mae": {
+      "automatic": 0,
+      "fixed": 8,
+      "oneExampleGeometry": 0
+    },
+    "rows": [
+      {
+        "id": "paper",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "pool",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "quiet",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "rim",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "angle",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "arrival",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "sky",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      },
+      {
+        "id": "lake",
+        "autoGap": 24,
+        "fixedGap": 16,
+        "calibrated": 24
+      }
+    ]
+  },
+  {
+    "name": "spacious",
+    "target": 68,
+    "edits": [
+      -170,
+      -111,
+      196,
+      136
+    ],
+    "mae": {
+      "automatic": 0,
+      "fixed": 52,
+      "oneExampleGeometry": 0
+    },
+    "rows": [
+      {
+        "id": "paper",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "pool",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "quiet",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "rim",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "angle",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "arrival",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "sky",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      },
+      {
+        "id": "lake",
+        "autoGap": 68,
+        "fixedGap": 16,
+        "calibrated": 68
+      }
+    ]
+  }
+]

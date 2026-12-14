@@ -1,0 +1,55 @@
+[
+  {
+    "shot": {
+      "id": "teach-halo",
+      "design": "eclipse",
+      "ratio": "16:9",
+      "title": "光环掠过",
+      "value": "04.6 s",
+      "caption": [
+        "两颗星体慢慢接近",
+        "留意最细的一弯光"
+      ],
+      "side": "bottom",
+      "anchor": "bottom",
+      "inset": 262,
+      "lift": 156,
+      "drift": 0,
+      "labelTime": [
+        16,
+        150
+      ],
+      "captionTime": [
+        27,
+        150
+      ]
+    },
+    "shift": -138
+  },
+  {
+    "shot": {
+      "id": "teach-sonar",
+      "design": "signal",
+      "ratio": "9:16",
+      "title": "回声距离",
+      "value": "36 m",
+      "caption": [
+        "第二道波峰是回声"
+      ],
+      "side": "bottom",
+      "anchor": "bottom",
+      "inset": 412,
+      "lift": 156,
+      "drift": 0,
+      "labelTime": [
+        16,
+        150
+      ],
+      "captionTime": [
+        27,
+        150
+      ]
+    },
+    "shift": -79
+  }
+]

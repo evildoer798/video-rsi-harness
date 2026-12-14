@@ -1,0 +1,72 @@
+[
+  {
+    "id": "new-eclipse",
+    "design": "eclipse",
+    "ratio": "16:9",
+    "title": "月影凌空",
+    "value": "04.8 s",
+    "caption": [
+      "月影沿着光环向右移动",
+      "最后的光从边缘透出来"
+    ],
+    "side": "bottom",
+    "anchor": "bottom",
+    "inset": 258,
+    "lift": 152,
+    "drift": 17,
+    "labelTime": [
+      16,
+      150
+    ],
+    "captionTime": [
+      27,
+      150
+    ]
+  },
+  {
+    "id": "safe-lake",
+    "design": "tide",
+    "ratio": "16:9",
+    "title": "静水流深",
+    "value": "09.4 m",
+    "caption": [
+      "风在水面留下痕迹"
+    ],
+    "side": "bottom",
+    "anchor": "bottom",
+    "inset": 310,
+    "lift": 4,
+    "drift": 12,
+    "labelTime": [
+      16,
+      150
+    ],
+    "captionTime": [
+      27,
+      150
+    ]
+  },
+  {
+    "id": "new-signal",
+    "design": "signal",
+    "ratio": "16:9",
+    "title": "信号延迟",
+    "value": "80 ms",
+    "caption": [
+      "两个波峰没有同时抵达"
+    ],
+    "side": "top",
+    "anchor": "top",
+    "inset": 190,
+    "lift": 166,
+    "drift": 22,
+    "labelTime": [
+      16,
+      150
+    ],
+    "captionTime": [
+      27,
+      150
+    ]
+  }
+]

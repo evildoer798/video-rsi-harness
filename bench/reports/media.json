@@ -1,0 +1,1515 @@
+{
+  "lock": {
+    "lessons": "aab9e03f24d9769e8326956609aace88ecd51fedad5ad3c051b35caad0a7a6b0",
+    "validation": "67bfe62466b7bedb38894da79bb2ed0528ef46e10d1d780a91e77b16d8155057",
+    "test": "4ca306810ea3a241ab7841e3ddb854296e4350b482524d7623be86a4b2a2400c",
+    "rules": "d3a0d4d41779c0e33a4ba528744b71b53100df64feb451920ddda1730e0a4f0d"
+  },
+  "files": [
+    {
+      "name": "arc-baseline.mp4",
+      "sha256": "30326e97b38efd595aa5d8784fa093786ebc9a8cd8dad0a922806364ce380aa5",
+      "id": "arc",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -133
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 22.59,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "arc-fixed.mp4",
+      "sha256": "a060d18c90e2fecf6fcab407426b37c723264f34526eaa998cb9ccb91d7d5c54",
+      "id": "arc",
+      "shift": -165,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 23.64,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "arc-supplied.mp4",
+      "sha256": "d6a326807288db6e0caa04a21e9a9286b1f0eddfef6cd5421edb3405bd8d1bec",
+      "id": "arc",
+      "shift": -185,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 23.6,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "echo-baseline.mp4",
+      "sha256": "7e66817549e7c6fc7f1f01c1ad2922d311171a5bc0c13692a416558fd53fbbb8",
+      "id": "echo",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -117
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 10.7,
+        "maxContrast": 249
+      }
+    },
+    {
+      "name": "echo-fixed.mp4",
+      "sha256": "2da5b4381750b54459f1f9840fd1f4bee3cfae78c2788289ca5ddd754dee03f6",
+      "id": "echo",
+      "shift": -148,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 11.89,
+        "maxContrast": 251
+      }
+    },
+    {
+      "name": "echo-supplied.mp4",
+      "sha256": "6a7b745e616738069e1212c3399afe7a24d84e957818bfc478b57435e0ad6350",
+      "id": "echo",
+      "shift": -168,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 11.88,
+        "maxContrast": 251
+      }
+    },
+    {
+      "name": "estuary-baseline.mp4",
+      "sha256": "5f5b8112613eeea2e0daeb024e37492a58c2b6f71d5086aa4dc6218a904964cd",
+      "id": "estuary",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -32
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.08,
+        "maxContrast": 251
+      }
+    },
+    {
+      "name": "estuary-fixed.mp4",
+      "sha256": "1f4310a3158a31ad87c8c7d53df4cd77d364f5764a9818b6a83fbae9d60c8474",
+      "id": "estuary",
+      "shift": 298,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.2,
+        "maxContrast": 252
+      }
+    },
+    {
+      "name": "estuary-supplied.mp4",
+      "sha256": "0fcdc9d3a0516f8f759477049e4400ee5774c65d1452b8703a0f741ae3d64cbd",
+      "id": "estuary",
+      "shift": 318,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.2,
+        "maxContrast": 251
+      }
+    },
+    {
+      "name": "slope-baseline.mp4",
+      "sha256": "f85b098fa3f18c97f6476f8d735032a71e7751c19d40dd76a5c1f1e544fa0dd0",
+      "id": "slope",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 5
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 13.63,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "slope-fixed.mp4",
+      "sha256": "b4c759e02c7c25bcee5d12909d01b99343066ec28f6df21c7cc7585ae0b811f6",
+      "id": "slope",
+      "shift": 245,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 13.67,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "slope-supplied.mp4",
+      "sha256": "e97a8a5e0fadd6ba96983481c91c7029fe7f270234099c6b939ba37e4fabaa6a",
+      "id": "slope",
+      "shift": 265,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 13.66,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "shadow-baseline.mp4",
+      "sha256": "61854aed4d2e796095391cd9420bbaa4ecba5fde57588bba34eb5b099b384456",
+      "id": "shadow",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -145
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.85,
+        "maxContrast": 249
+      }
+    },
+    {
+      "name": "shadow-fixed.mp4",
+      "sha256": "e5a0433fedd9666a10ee8cced982ff4e2ecd09e61605d4b1cf71fc58e39c03fe",
+      "id": "shadow",
+      "shift": -185,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.16,
+        "maxContrast": 249
+      }
+    },
+    {
+      "name": "shadow-supplied.mp4",
+      "sha256": "006694303cdf6e28296ec20617352f50572948115b4fc66c6974ec0186f5ad18",
+      "id": "shadow",
+      "shift": -205,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.15,
+        "maxContrast": 249
+      }
+    },
+    {
+      "name": "peaks-baseline.mp4",
+      "sha256": "3df15f29174cc0353d6e66ccdc7544f759abe9f5eef327aebbe2f8b2f8f1044d",
+      "id": "peaks",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -83
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 14.11,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "peaks-fixed.mp4",
+      "sha256": "baf28ad01ded3cc2ea47deb3cd962d6058eefc49cb2a07c027283dfb2a9d1b56",
+      "id": "peaks",
+      "shift": -157,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 15.03,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "peaks-supplied.mp4",
+      "sha256": "28ee523e8612ef599bfd94d3a5799e0f7766a3a5922b84118b0b78c3b1b3fca1",
+      "id": "peaks",
+      "shift": -177,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 15.05,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "crest-baseline.mp4",
+      "sha256": "54e21b4286f35bae3e38c483292a07cd26698168def5acfeec30cc9fa3841043",
+      "id": "crest",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -68
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 24.17,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "crest-fixed.mp4",
+      "sha256": "f87bbbd8301b8ab8461c0768d3ca615aa34b85c8afd723ab17295ffc1e4564ab",
+      "id": "crest",
+      "shift": 230,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 24.49,
+        "maxContrast": 252
+      }
+    },
+    {
+      "name": "crest-supplied.mp4",
+      "sha256": "76d787767c2d67c534502626b4f82cdb78cb6f861017b8731229358b52b200e9",
+      "id": "crest",
+      "shift": 250,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 24.49,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "harmonics-baseline.mp4",
+      "sha256": "8ea376de2737db17e7a91fb1d44313fa1561d76004908ef510466feb88bcee43",
+      "id": "harmonics",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -44
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 12.08,
+        "maxContrast": 245
+      }
+    },
+    {
+      "name": "harmonics-fixed.mp4",
+      "sha256": "401cfc9eba9d7446141155c355f5358c55d63db635275a0a0d1fea7e67d07148",
+      "id": "harmonics",
+      "shift": 229,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 12.14,
+        "maxContrast": 245
+      }
+    },
+    {
+      "name": "harmonics-supplied.mp4",
+      "sha256": "b9952188c0e816499f8c5be4b3ec6c5db71ba7acc0184ac1168e5d4659c6b232",
+      "id": "harmonics",
+      "shift": 249,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 12.15,
+        "maxContrast": 245
+      }
+    },
+    {
+      "name": "ripple-baseline.mp4",
+      "sha256": "2ff933cce0a3ca653f14dcaac4a11f94d153fd0a201b674a6705eaef7c2ad4a3",
+      "id": "ripple",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -116
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 23.7,
+        "maxContrast": 246
+      }
+    },
+    {
+      "name": "ripple-fixed.mp4",
+      "sha256": "44985a36a2ed0bb4f8ba1b16c7e10c4fef79ec7f5bfed3a4118ecde597f09855",
+      "id": "ripple",
+      "shift": -182,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 24.43,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "ripple-supplied.mp4",
+      "sha256": "25aca5609d766c7e09eea6e55afced5146d442706d0c1f217796330494e5d58c",
+      "id": "ripple",
+      "shift": -202,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 24.48,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "shore-baseline.mp4",
+      "sha256": "57f20169b818fa42643459581aa29618ea22094a09c7a08d550a03417493e13f",
+      "id": "shore",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -119
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.94,
+        "maxContrast": 246
+      }
+    },
+    {
+      "name": "shore-fixed.mp4",
+      "sha256": "79e28cbf3b0ecd66609573967e5af49db0955d0b2417f3c31f686cdbab60b4ac",
+      "id": "shore",
+      "shift": -134,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 17.98,
+        "maxContrast": 246
+      }
+    },
+    {
+      "name": "shore-supplied.mp4",
+      "sha256": "018fa496a0b36c2a23b9c2c8a7242bee474e2b22adc941a8f436c45cc110d880",
+      "id": "shore",
+      "shift": -154,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 18.01,
+        "maxContrast": 246
+      }
+    },
+    {
+      "name": "approach-baseline.mp4",
+      "sha256": "6032e18b5196b6cbd1ba8b890ef63711fd38d7ee8a82e6bfdd12e187e3f6de31",
+      "id": "approach",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 5
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 14.96,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "approach-fixed.mp4",
+      "sha256": "5921d2f7b282cec714ba371b76a9573b8fcfbe20e87da495f4a726c7c9e5cb04",
+      "id": "approach",
+      "shift": 245,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 14.96,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "approach-supplied.mp4",
+      "sha256": "88e1ee827a34d68b9e3175c06e3b523282e5c2929c6062df5c7bea4c99444b24",
+      "id": "approach",
+      "shift": 265,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 14.93,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "range-baseline.mp4",
+      "sha256": "88a6e7445674d2bcdd3c77cd25505bf73efeacefc96dd47d3dab904f13222857",
+      "id": "range",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -39
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.51,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "range-fixed.mp4",
+      "sha256": "31a27501b4a8a16dcdd11a57eb37bd27309cd85a48d8fb234aed5de723a080ff",
+      "id": "range",
+      "shift": 291,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.56,
+        "maxContrast": 250
+      }
+    },
+    {
+      "name": "range-supplied.mp4",
+      "sha256": "5686272eae2806584ab22a1cd3de941e7bd2133400df72649d2d23224ee0c412",
+      "id": "range",
+      "shift": 311,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.58,
+        "maxContrast": 250
+      }
+    },
+    {
+      "name": "soft-light-baseline.mp4",
+      "sha256": "3d32de3573394ca691fb28bade4363f22d4e5b85cc69186b3d4ce780e7c6f3a4",
+      "id": "soft-light",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 56
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 15.84,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "harbour-baseline.mp4",
+      "sha256": "c59427984f6d1818f981712596374b39d39d8a6d99a365ef8b9024f762a2c91e",
+      "id": "harbour",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 97
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 11.93,
+        "maxContrast": 249
+      }
+    },
+    {
+      "name": "carrier-baseline.mp4",
+      "sha256": "a501a5f73cd5500cac3291e47e2b51005a909d11bd8a874a8b6eff8a3365db8d",
+      "id": "carrier",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -50
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.38,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "carrier-fixed.mp4",
+      "sha256": "9fafe3eaea094373cd1bedf3956684179f693d99e5e8058dfbb54aa5eb865733",
+      "id": "carrier",
+      "shift": 65,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.63,
+        "maxContrast": 254
+      }
+    },
+    {
+      "name": "carrier-supplied.mp4",
+      "sha256": "1d23ec9f8f4e8b299d790509b3239dedf3d9d664eab3f3622b0936d3f2f24431",
+      "id": "carrier",
+      "shift": 85,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 16.58,
+        "maxContrast": 253
+      }
+    },
+    {
+      "name": "summit-baseline.mp4",
+      "sha256": "116b58fcd8b2c8631c534c1f43622af1f9c8d9da2f1ee88c7c618199ba360c39",
+      "id": "summit",
+      "shift": 0,
+      "overlapFrames": 123,
+      "masks": {
+        "frames": 150,
+        "intersections": 123,
+        "clipping": 0,
+        "missing": 0,
+        "closest": -88
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 9.94,
+        "maxContrast": 252
+      }
+    },
+    {
+      "name": "summit-fixed.mp4",
+      "sha256": "89a01c227be6bf607233abf69d2ce64b3f923b0bcb3fb6a6bc42a01c8b68009d",
+      "id": "summit",
+      "shift": 103,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 15
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 10.83,
+        "maxContrast": 252
+      }
+    },
+    {
+      "name": "summit-supplied.mp4",
+      "sha256": "63291287630202baa258c92b354827e90156f136275aab138cfb3d84baf3d4d5",
+      "id": "summit",
+      "shift": 123,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 35
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 10.85,
+        "maxContrast": 250
+      }
+    },
+    {
+      "name": "night-baseline.mp4",
+      "sha256": "b1ec8a76416e100111db2b057e5e3ef028768e18d7481238fa473b1ae9fef9b8",
+      "id": "night",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": null
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 3.03,
+        "maxContrast": 236
+      }
+    },
+    {
+      "name": "rain-baseline.mp4",
+      "sha256": "5168ce26cbf134b0c91c39439c482afd3ac4cf5e8dd7cb4d98b99d6056e2fea7",
+      "id": "rain",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": null
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 4.17,
+        "maxContrast": 231
+      }
+    },
+    {
+      "name": "bend-baseline.mp4",
+      "sha256": "98ecd5dfe3d7c7b629268c28c58abab748a42b25593fe27108e14a729d2aac19",
+      "id": "bend",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": null
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 8.92,
+        "maxContrast": 246
+      }
+    },
+    {
+      "name": "break-baseline.mp4",
+      "sha256": "5608b4ffe92d8c52aea44ad22d387f5047246464e4045ac6398dd6f3b780ee92",
+      "id": "break",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": null
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 9.9,
+        "maxContrast": 244
+      }
+    },
+    {
+      "name": "flare-baseline.mp4",
+      "sha256": "926ee73bd61ba1919f0d00065a0a0393d81edd3faa1c98b6a28f7fcb0dc2a745",
+      "id": "flare",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 516
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 14.14,
+        "maxContrast": 255
+      }
+    },
+    {
+      "name": "rivers-baseline.mp4",
+      "sha256": "0eceb3f004b91a9621c1044bec964f31b67b58391346eda1ecc6f3826d7f5829",
+      "id": "rivers",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 1086
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 10.14,
+        "maxContrast": 252
+      }
+    },
+    {
+      "name": "phase-baseline.mp4",
+      "sha256": "c5c095a9b38f13beadca4b2323edca3aa1362fcc58f4cb67a9001ad5807404d1",
+      "id": "phase",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 1034
+      },
+      "decoded": {
+        "width": 540,
+        "height": 960,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 11.49,
+        "maxContrast": 250
+      }
+    },
+    {
+      "name": "ferry-baseline.mp4",
+      "sha256": "b42b2f4e98ff463357ab0f42275fcc4e73922303eb5262fffd83df32066e84b5",
+      "id": "ferry",
+      "shift": 0,
+      "overlapFrames": 0,
+      "masks": {
+        "frames": 150,
+        "intersections": 0,
+        "clipping": 0,
+        "missing": 0,
+        "closest": 398
+      },
+      "decoded": {
+        "width": 960,
+        "height": 540,
+        "frames": 150,
+        "fps": 30,
+        "seconds": 5,
+        "video": "h264",
+        "audio": "aac",
+        "maxFrameDiff": 12.79,
+        "maxContrast": 253
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "arc",
+      "baseline": "arc-baseline.mp4",
+      "fixed": "arc-fixed.mp4",
+      "supplied": "arc-supplied.mp4",
+      "automatic": "arc-supplied.mp4"
+    },
+    {
+      "id": "echo",
+      "baseline": "echo-baseline.mp4",
+      "fixed": "echo-fixed.mp4",
+      "supplied": "echo-supplied.mp4",
+      "automatic": "echo-supplied.mp4"
+    },
+    {
+      "id": "estuary",
+      "baseline": "estuary-baseline.mp4",
+      "fixed": "estuary-fixed.mp4",
+      "supplied": "estuary-supplied.mp4",
+      "automatic": "estuary-supplied.mp4"
+    },
+    {
+      "id": "slope",
+      "baseline": "slope-baseline.mp4",
+      "fixed": "slope-fixed.mp4",
+      "supplied": "slope-supplied.mp4",
+      "automatic": "slope-supplied.mp4"
+    },
+    {
+      "id": "shadow",
+      "baseline": "shadow-baseline.mp4",
+      "fixed": "shadow-fixed.mp4",
+      "supplied": "shadow-supplied.mp4",
+      "automatic": "shadow-supplied.mp4"
+    },
+    {
+      "id": "peaks",
+      "baseline": "peaks-baseline.mp4",
+      "fixed": "peaks-fixed.mp4",
+      "supplied": "peaks-supplied.mp4",
+      "automatic": "peaks-supplied.mp4"
+    },
+    {
+      "id": "crest",
+      "baseline": "crest-baseline.mp4",
+      "fixed": "crest-fixed.mp4",
+      "supplied": "crest-supplied.mp4",
+      "automatic": "crest-supplied.mp4"
+    },
+    {
+      "id": "harmonics",
+      "baseline": "harmonics-baseline.mp4",
+      "fixed": "harmonics-fixed.mp4",
+      "supplied": "harmonics-supplied.mp4",
+      "automatic": "harmonics-supplied.mp4"
+    },
+    {
+      "id": "ripple",
+      "baseline": "ripple-baseline.mp4",
+      "fixed": "ripple-fixed.mp4",
+      "supplied": "ripple-supplied.mp4",
+      "automatic": "ripple-supplied.mp4"
+    },
+    {
+      "id": "shore",
+      "baseline": "shore-baseline.mp4",
+      "fixed": "shore-fixed.mp4",
+      "supplied": "shore-supplied.mp4",
+      "automatic": "shore-supplied.mp4"
+    },
+    {
+      "id": "approach",
+      "baseline": "approach-baseline.mp4",
+      "fixed": "approach-fixed.mp4",
+      "supplied": "approach-supplied.mp4",
+      "automatic": "approach-supplied.mp4"
+    },
+    {
+      "id": "range",
+      "baseline": "range-baseline.mp4",
+      "fixed": "range-fixed.mp4",
+      "supplied": "range-supplied.mp4",
+      "automatic": "range-supplied.mp4"
+    },
+    {
+      "id": "soft-light",
+      "baseline": "soft-light-baseline.mp4",
+      "fixed": "soft-light-baseline.mp4",
+      "supplied": "soft-light-baseline.mp4",
+      "automatic": "soft-light-baseline.mp4"
+    },
+    {
+      "id": "harbour",
+      "baseline": "harbour-baseline.mp4",
+      "fixed": "harbour-baseline.mp4",
+      "supplied": "harbour-baseline.mp4",
+      "automatic": "harbour-baseline.mp4"
+    },
+    {
+      "id": "carrier",
+      "baseline": "carrier-baseline.mp4",
+      "fixed": "carrier-fixed.mp4",
+      "supplied": "carrier-supplied.mp4",
+      "automatic": "carrier-supplied.mp4"
+    },
+    {
+      "id": "summit",
+      "baseline": "summit-baseline.mp4",
+      "fixed": "summit-fixed.mp4",
+      "supplied": "summit-supplied.mp4",
+      "automatic": "summit-supplied.mp4"
+    },
+    {
+      "id": "night",
+      "baseline": "night-baseline.mp4",
+      "fixed": "night-baseline.mp4",
+      "supplied": "night-baseline.mp4",
+      "automatic": "night-baseline.mp4"
+    },
+    {
+      "id": "rain",
+      "baseline": "rain-baseline.mp4",
+      "fixed": "rain-baseline.mp4",
+      "supplied": "rain-baseline.mp4",
+      "automatic": "rain-baseline.mp4"
+    },
+    {
+      "id": "bend",
+      "baseline": "bend-baseline.mp4",
+      "fixed": "bend-baseline.mp4",
+      "supplied": "bend-baseline.mp4",
+      "automatic": "bend-baseline.mp4"
+    },
+    {
+      "id": "break",
+      "baseline": "break-baseline.mp4",
+      "fixed": "break-baseline.mp4",
+      "supplied": "break-baseline.mp4",
+      "automatic": "break-baseline.mp4"
+    },
+    {
+      "id": "flare",
+      "baseline": "flare-baseline.mp4",
+      "fixed": "flare-baseline.mp4",
+      "supplied": "flare-baseline.mp4",
+      "automatic": "flare-baseline.mp4"
+    },
+    {
+      "id": "rivers",
+      "baseline": "rivers-baseline.mp4",
+      "fixed": "rivers-baseline.mp4",
+      "supplied": "rivers-baseline.mp4",
+      "automatic": "rivers-baseline.mp4"
+    },
+    {
+      "id": "phase",
+      "baseline": "phase-baseline.mp4",
+      "fixed": "phase-baseline.mp4",
+      "supplied": "phase-baseline.mp4",
+      "automatic": "phase-baseline.mp4"
+    },
+    {
+      "id": "ferry",
+      "baseline": "ferry-baseline.mp4",
+      "fixed": "ferry-baseline.mp4",
+      "supplied": "ferry-baseline.mp4",
+      "automatic": "ferry-baseline.mp4"
+    }
+  ],
+  "complete": true,
+  "summary": {
+    "baseline": {
+      "shots": 24,
+      "overlapShots": 12,
+      "overlapFrames": 1476,
+      "clipped": 0,
+      "missing": 0,
+      "decodedFrames": 3600
+    },
+    "fixed": {
+      "shots": 24,
+      "overlapShots": 0,
+      "overlapFrames": 0,
+      "clipped": 0,
+      "missing": 0,
+      "decodedFrames": 3600
+    },
+    "supplied": {
+      "shots": 24,
+      "overlapShots": 0,
+      "overlapFrames": 0,
+      "clipped": 0,
+      "missing": 0,
+      "decodedFrames": 3600
+    },
+    "automatic": {
+      "shots": 24,
+      "overlapShots": 0,
+      "overlapFrames": 0,
+      "clipped": 0,
+      "missing": 0,
+      "decodedFrames": 3600
+    }
+  }
+}

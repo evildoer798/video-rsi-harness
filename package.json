@@ -1,0 +1,27 @@
+{
+  "name": "video-rsi-harness",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "Learn reusable layout corrections from rejected video shots and replay them on new stories.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test && npm run replay",
+    "smoke": "node scripts/smoke-studio.mjs",
+    "studio": "node cli.mjs studio",
+    "demo": "node cli.mjs demo",
+    "evaluate": "node scripts/evaluate.mjs",
+    "render": "node scripts/render.mjs",
+    "film": "node scripts/film.mjs",
+    "verify": "node scripts/verify.mjs && node scripts/review.mjs",
+    "review": "node scripts/review.mjs",
+    "reel": "node scripts/reel.mjs",
+    "replay": "node scripts/evaluate.mjs --check --out bench/reports/fixtures.json && node scripts/evaluate.mjs --check --plans bench/qwen-layouts.json --out bench/reports/qwen.json && node scripts/preferences.mjs --check --out bench/reports/preferences.json && node scripts/adaptation.mjs --check --out bench/reports/adaptation.json"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>镜头复盘室 · Video RSI Harness</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/web/studio.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="identity">
+        <svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true">
+          <path d="M0 3h7l8 13L22 3h8L15 28Z" fill="currentColor" />
+          <circle cx="29" cy="22" r="4" fill="#db542f" />
+        </svg>
+        <span>Video RSI <em>Harness</em></span>
+      </div>
+      <nav aria-label="工作区">
+        <button data-page="compare" aria-current="page">镜头对照</button>
+        <button data-page="library">经验库</button>
+        <button data-page="results">实验结果</button>
+      </nav>
+      <span class="local"><i></i>本地运行</span>
+    </header>
+    <main>
+      <section id="compare">
+        <div class="lead">
+          <div>
+            <div class="kicker">SHOT REVIEW <span>/ 01</span></div>
+            <h1>镜头复盘室</h1>
+          </div>
+          <div class="tools">
+            <label
+              >经验来源
+              <select id="source">
+                <option value="demo">示例经验</option>
+                <option value="personal">我的经验</option>
+              </select>
+            </label>
+            <button id="export" class="accent">
+              <svg
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M12 3v13m-6-6 6 6 6-6M3 16v5h18v-5" /></svg
+              >导出 MP4
+            </button>
+          </div>
+        </div>
+        <div id="strip" aria-label="选择演示镜头"></div>
+        <div class="viewer">
+          <div class="stage" id="stage">
+            <article>
+              <div class="tag">
+                <h2><span>A</span> 原始排版</h2>
+                <output id="rawLabel"></output>
+              </div>
+              <canvas id="before" aria-label="原始镜头"></canvas>
+            </article>
+            <article>
+              <div class="tag">
+                <h2><span>B</span> <span id="afterName">自动复用</span></h2>
+                <output id="newLabel"></output>
+              </div>
+              <canvas id="after" aria-label="修订镜头"></canvas>
+            </article>
+          </div>
+          <div class="transport">
+            <button id="play" aria-label="播放" title="播放或暂停">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path id="playIcon" d="M6 3L21 12 6 21Z" />
+              </svg>
+            </button>
+            <span class="mono" id="timer"></span>
+            <input type="range" id="scrub" aria-label="两版同步定位" min="0" max="149" step="1" value="80" />
+            <span class="mono end">05.00</span>
+            <label class="guide"><input type="checkbox" id="guides" />显示字幕区</label>
+          </div>
+        </div>
+        <div id="explanation" aria-live="polite">
+          <div class="signal"></div>
+          <div>
+            <h2 id="verdict"></h2>
+            <p id="reason"></p>
+          </div>
+          <button id="detail" class="link">查看经验 →</button>
+        </div>
+        <div class="panels">
+          <article>
+            <div class="sectionTitle">
+              <h2>换一条内容</h2>
+              <button id="reset" class="link">还原本镜</button>
+            </div>
+            <div class="fields">
+              <label>标题<input id="title" maxlength="12" required /></label>
+              <label>数值或注释<input id="value" maxlength="12" required /></label>
+              <label class="both"
+                >字幕 <small>每行最多 22 个字，最多两行。留空可移除字幕</small
+                ><textarea id="caption" rows="2" spellcheck="false"></textarea>
+              </label>
+              <label
+                >画幅<select id="ratio">
+                  <option>16:9</option>
+                  <option>9:16</option>
+                </select></label
+              >
+              <label
+                >字幕位置<select id="side">
+                  <option value="bottom">底部</option>
+                  <option value="top">顶部</option>
+                </select></label
+              >
+            </div>
+            <button id="shotJson">保存镜头 JSON</button>
+          </article>
+          <article>
+            <div class="sectionTitle">
+              <h2>修正方式</h2>
+              <span class="mono" id="shape"></span>
+            </div>
+            <div class="choices" id="modes">
+              <button data-mode="auto" aria-pressed="true">自动复用</button>
+              <button data-mode="fixed" aria-pressed="false">固定避让</button>
+              <button data-mode="manual" aria-pressed="false">手动修正</button>
+            </div>
+            <label class="moveLabel">标题组位移 <output id="amount"></output></label>
+            <input type="range" id="move" min="-420" max="420" step="1" value="0" aria-label="标题组垂直位移" />
+            <div class="rangeEnds"><span>向上</span><span>向下</span></div>
+            <p id="teachHint"></p>
+            <button id="accept" class="dark">确认修正并记录</button>
+          </article>
+        </div>
+      </section>
+      <section id="library" hidden>
+        <div class="lead">
+          <div>
+            <div class="kicker">MEMORY <span>/ 02</span></div>
+            <h1>经验库</h1>
+          </div>
+          <div class="tools">
+            <button id="import">导入我的经验</button
+            ><input id="file" type="file" accept=".json,application/json" hidden /><button
+              class="dark"
+              id="bookJson"
+            >
+              导出当前经验
+            </button>
+          </div>
+        </div>
+        <div id="shelves" class="choices">
+          <button data-shelf="demo">示例经验</button><button data-shelf="personal">我的经验</button>
+        </div>
+        <p class="intro">
+          同一方向至少需要两种不同布局。系统先比较三种方法，统一规则误差过大时会尝试按画幅分别学习。新规则通过独立检查才启用。个人记录只存于此浏览器，导出文件会保留教学文字。
+        </p>
+        <div id="rules"></div>
+        <div class="sectionTitle">
+          <h2>操作记录</h2>
+          <button id="undo">回退最近一版</button>
+        </div>
+        <ul id="events"></ul>
+        <button class="link back">← 返回镜头对照</button>
+      </section>
+      <section id="results" hidden>
+        <div class="lead">
+          <div>
+            <div class="kicker">PAIRED REPLAY <span>/ 03</span></div>
+            <h1>实验结果</h1>
+          </div>
+        </div>
+        <p class="intro">
+          每条镜头共用一份 Qwen 排版建议，分别回放四种处理结果。共 24 个原创镜头，每个 5 秒、每秒 30
+          帧。下方显示排版合格数，编辑镜头不会改变实验记录。
+        </p>
+        <div id="totals"></div>
+        <p class="finding">
+          固定几何避让也通过了所有样例。这个实验支持自动纠错，无法证明学习在防遮挡上胜过直接计算，也未测整片审美。
+        </p>
+        <div class="sectionTitle">
+          <h2>逐镜回放</h2>
+          <span>点选一行载入同一份原稿</span>
+        </div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th>题目</th>
+                <th>画幅</th>
+                <th>原稿相交帧</th>
+                <th>修订后相交帧</th>
+                <th>位移</th>
+              </tr>
+            </thead>
+            <tbody id="resultsTable"></tbody>
+          </table>
+        </div>
+        <button class="link back">← 返回镜头对照</button>
+      </section>
+      <footer>Video RSI Harness <span>LOCAL · 5 SEC / 30 FPS</span></footer>
+    </main>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="/web/app.mjs"></script>
+  </body>
+</html>

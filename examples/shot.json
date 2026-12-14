@@ -1,0 +1,24 @@
+{
+  "id": "new-ridge",
+  "design": "ridge",
+  "ratio": "9:16",
+  "title": "山脊抬升",
+  "value": "1,280 m",
+  "caption": [
+    "层层等高线",
+    "勾勒出远处的峰顶"
+  ],
+  "side": "bottom",
+  "anchor": "bottom",
+  "inset": 457,
+  "lift": 174,
+  "drift": 12,
+  "labelTime": [
+    16,
+    150
+  ],
+  "captionTime": [
+    27,
+    150
+  ]
+}

@@ -1,0 +1,531 @@
+[
+  {
+    "examples": 2,
+    "rule": {
+      "algorithm": "layout-fit/1",
+      "side": "bottom",
+      "family": "shift",
+      "parameter": 119,
+      "sources": [
+        "teach-halo",
+        "teach-sonar"
+      ],
+      "examplesHash": "f2011d9a0b7fd0c55d3514e5049d9a36f167fbfcdaad8576cee096d8233baac2",
+      "prior": [
+        "shift",
+        "anchor",
+        "clearance"
+      ],
+      "ranked": [
+        {
+          "side": "bottom",
+          "family": "shift",
+          "parameter": 119,
+          "error": 15
+        },
+        {
+          "side": "bottom",
+          "family": "clearance",
+          "parameter": 46,
+          "error": 44
+        },
+        {
+          "side": "bottom",
+          "family": "anchor",
+          "parameter": 456,
+          "error": 135
+        }
+      ],
+      "id": "e02436e8e8e3791db491b2ece460660b9f84f58715ff0d20af14c181cc113760"
+    },
+    "gate": {
+      "algorithm": "layout-fit/1",
+      "ruleId": "e02436e8e8e3791db491b2ece460660b9f84f58715ff0d20af14c181cc113760",
+      "suiteHash": "67bfe62466b7bedb38894da79bb2ed0528ef46e10d1d780a91e77b16d8155057",
+      "safeGap": 16,
+      "targets": 2,
+      "controls": 4,
+      "fixed": 2,
+      "regressions": 0,
+      "meanFitError": 7.5,
+      "stress": {
+        "count": 24,
+        "failures": [
+          {
+            "seed": "gate-cove",
+            "lift": 156,
+            "lines": 2,
+            "ok": false
+          },
+          {
+            "seed": "gate-cove",
+            "lift": 208,
+            "lines": 1,
+            "ok": false
+          },
+          {
+            "seed": "gate-cove",
+            "lift": 208,
+            "lines": 2,
+            "ok": false
+          },
+          {
+            "seed": "gate-cove",
+            "lift": 260,
+            "lines": 1,
+            "ok": false
+          },
+          {
+            "seed": "gate-cove",
+            "lift": 260,
+            "lines": 2,
+            "ok": false
+          },
+          {
+            "seed": "gate-shadow",
+            "lift": 208,
+            "lines": 2,
+            "ok": false
+          },
+          {
+            "seed": "gate-shadow",
+            "lift": 260,
+            "lines": 1,
+            "ok": false
+          },
+          {
+            "seed": "gate-shadow",
+            "lift": 260,
+            "lines": 2,
+            "ok": false
+          }
+        ]
+      },
+      "passed": false,
+      "results": [
+        {
+          "id": "gate-cove",
+          "target": true,
+          "safeBefore": false,
+          "safeAfter": true,
+          "active": true,
+          "shift": -119,
+          "why": "applied",
+          "gap": 73
+        },
+        {
+          "id": "gate-shadow",
+          "target": true,
+          "safeBefore": false,
+          "safeAfter": true,
+          "active": true,
+          "shift": -119,
+          "why": "applied",
+          "gap": 16
+        },
+        {
+          "id": "gate-interval",
+          "target": false,
+          "safeBefore": false,
+          "safeAfter": false,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": -113
+        },
+        {
+          "id": "gate-valley",
+          "target": false,
+          "safeBefore": false,
+          "safeAfter": false,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": -163
+        },
+        {
+          "id": "gate-reflection",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "already-safe",
+          "gap": 202
+        },
+        {
+          "id": "gate-quiet",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": null
+        },
+        {
+          "id": "gate-break",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": null
+        },
+        {
+          "id": "gate-cloud",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "another-edge",
+          "gap": 487
+        }
+      ]
+    },
+    "rows": [
+      {
+        "id": "mist",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": -119,
+        "accepted": false,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "prism",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": -149,
+        "accepted": false,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "harmonic",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 42,
+        "accepted": true,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "surf",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": -107,
+        "accepted": false,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "trees",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 83,
+        "accepted": true,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "beam",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": 66,
+        "accepted": true,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "spectrum",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": -163,
+        "accepted": false,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "drops",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 24,
+        "accepted": true,
+        "match": false,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      }
+    ],
+    "acceptable": 4,
+    "exact": 0,
+    "fixedSafe": 8,
+    "fixedMatch": 0,
+    "onePerRatioMatch": 8
+  },
+  {
+    "examples": 4,
+    "rule": {
+      "algorithm": "layout-fit/1",
+      "side": "bottom",
+      "family": "ratio",
+      "parameter": {
+        "16:9": 24,
+        "9:16": 68
+      },
+      "sources": [
+        "teach-halo",
+        "teach-sonar",
+        "teach-sync",
+        "teach-hill"
+      ],
+      "examplesHash": "acefaaf90fbe6c00ae28b380d2d8612b1d66a2bd9fb324cd722d045e4c32bf71",
+      "prior": [
+        "shift",
+        "anchor",
+        "clearance"
+      ],
+      "ranked": [
+        {
+          "side": "bottom",
+          "family": "ratio",
+          "parameter": {
+            "16:9": 24,
+            "9:16": 68
+          },
+          "error": 0
+        },
+        {
+          "side": "bottom",
+          "family": "clearance",
+          "parameter": 46,
+          "error": 88
+        },
+        {
+          "side": "bottom",
+          "family": "shift",
+          "parameter": 137,
+          "error": 98
+        },
+        {
+          "side": "bottom",
+          "family": "anchor",
+          "parameter": 456,
+          "error": 402
+        }
+      ],
+      "id": "431034aaef973ebfcff03dce4b8fe3993f076de23e9fc3de9c325e0164f3e1cd"
+    },
+    "gate": {
+      "algorithm": "layout-fit/1",
+      "ruleId": "431034aaef973ebfcff03dce4b8fe3993f076de23e9fc3de9c325e0164f3e1cd",
+      "suiteHash": "67bfe62466b7bedb38894da79bb2ed0528ef46e10d1d780a91e77b16d8155057",
+      "safeGap": 16,
+      "targets": 2,
+      "controls": 4,
+      "fixed": 2,
+      "regressions": 0,
+      "meanFitError": 0,
+      "stress": {
+        "count": 24,
+        "failures": []
+      },
+      "passed": true,
+      "results": [
+        {
+          "id": "gate-cove",
+          "target": true,
+          "safeBefore": false,
+          "safeAfter": true,
+          "active": true,
+          "shift": -70,
+          "why": "applied",
+          "gap": 24
+        },
+        {
+          "id": "gate-shadow",
+          "target": true,
+          "safeBefore": false,
+          "safeAfter": true,
+          "active": true,
+          "shift": -171,
+          "why": "applied",
+          "gap": 68
+        },
+        {
+          "id": "gate-interval",
+          "target": false,
+          "safeBefore": false,
+          "safeAfter": false,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": -113
+        },
+        {
+          "id": "gate-valley",
+          "target": false,
+          "safeBefore": false,
+          "safeAfter": false,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": -163
+        },
+        {
+          "id": "gate-reflection",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "already-safe",
+          "gap": 202
+        },
+        {
+          "id": "gate-quiet",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": null
+        },
+        {
+          "id": "gate-break",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "wrong-side",
+          "gap": null
+        },
+        {
+          "id": "gate-cloud",
+          "target": false,
+          "safeBefore": true,
+          "safeAfter": true,
+          "active": false,
+          "shift": 0,
+          "why": "another-edge",
+          "gap": 487
+        }
+      ]
+    },
+    "rows": [
+      {
+        "id": "mist",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": 24,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "prism",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 68,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "harmonic",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 68,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "surf",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": 24,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "trees",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 68,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "beam",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": 24,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "spectrum",
+        "ratio": "16:9",
+        "target": 24,
+        "actual": 24,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      },
+      {
+        "id": "drops",
+        "ratio": "9:16",
+        "target": 68,
+        "actual": 68,
+        "accepted": true,
+        "match": true,
+        "fixedSafe": true,
+        "fixedMatch": false,
+        "perRatioMatch": true
+      }
+    ],
+    "acceptable": 8,
+    "exact": 8,
+    "fixedSafe": 8,
+    "fixedMatch": 0,
+    "onePerRatioMatch": 8
+  }
+]

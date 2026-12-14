@@ -1,0 +1,36 @@
+Video RSI Harness
+Copyright (c) 2026 KoroLiu and the short-video platform contributors
+Copyright (c) 2026 evildoer798 and the Video RSI Harness contributors
+
+The selected platform components listed below are distributed here under
+the MIT license by permission of the rights holder. This is an independent
+source distribution. The permission applies to the code included here.
+
+Platform-derived components
+
+  src/platform/layout.mjs and src/platform/layout.check.mjs
+    Layout review rules and fixture checks, adapted from the platform's
+    layout evaluator and its self-test. Existing acknowledgments retained.
+  src/platform/motion.mjs
+    Non-blank and temporal motion checks extracted from the frame evaluator.
+  src/platform/assemble.mjs
+    Loudness measurement, track length checks and gain/limiter conventions
+    from the render command, adapted to locally rendered clips.
+  src/platform/contract.mjs
+    Safe area coordinates and caption timing from the platform's shot types
+    and subtitle layer. The two-edge adapter is new.
+  src/platform/observations.mjs
+    Per-shot ledger inspection adapted from the platform's event logic.
+    Only known categories, counts and revision numbers are returned.
+  tools/frame_grid.py
+    Standalone six-frame grid utility adapted from the evaluation suite.
+    Machine-specific paths were removed and timing and output checks changed.
+
+The new studio, learning experiments, illustrations, generated score, and
+demo media are original contributions for this distribution. The historical
+asset catalogs, third-party motion packs, source films, logos, music, fonts,
+model weights and browser/encoder binaries are not included.
+
+Runtime tools and optional models remain subject to their own terms.
+See docs/dependencies.md. Retain this notice and the MIT license with copies
+of the software.

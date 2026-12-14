@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>24 个镜头 · 原稿与修订</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background: #12181c;
+        color: #f2f0e8;
+        font:
+          15px/1.6 'Microsoft YaHei',
+          'Noto Sans SC',
+          sans-serif;
+        margin: auto;
+        width: min(94%, 1380px);
+      }
+      header,
+      section,
+      .tags,
+      .controls {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      header {
+        justify-content: space-between;
+        padding: 30px 0 20px;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: 29px;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        font-size: 16px;
+        font-weight: 500;
+      }
+      em,
+      small,
+      output {
+        font:
+          13px 'Cascadia Mono',
+          monospace;
+        color: #f9a579;
+      }
+      button,
+      select {
+        color: inherit;
+        background: #242c32;
+        border: 1px solid #46525b;
+        font: inherit;
+        min-height: 40px;
+        padding: 6px 14px;
+        cursor: pointer;
+        border-radius: 6px;
+      }
+      button:hover,
+      button.primary {
+        background: #fa986b;
+        border-color: #fa986b;
+        color: #13181d;
+      }
+      #clip {
+        max-width: 100%;
+      }
+      .compare {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+      article {
+        min-width: 0;
+      }
+      video {
+        display: block;
+        width: 100%;
+        border-radius: 6px;
+        background: #101317;
+      }
+      .portrait {
+        max-width: min(73vh, 800px);
+        margin: auto;
+      }
+      .tags {
+        justify-content: space-between;
+        margin: 10px 0;
+        font-size: 14px;
+      }
+      #btxt {
+        color: #86e8ca;
+      }
+      .controls {
+        padding: 18px 0;
+      }
+      input[type='range'] {
+        flex: 1;
+        min-width: 90px;
+        accent-color: #f89368;
+      }
+      input {
+        accent-color: #f89368;
+      }
+      p {
+        color: #afbdc7;
+        font-size: 14px;
+      }
+      footer {
+        border-top: 1px solid #34414a;
+        padding: 18px 0 30px;
+      }
+      footer strong {
+        font-weight: 600;
+      }
+      @media (max-width: 740px) {
+        header {
+          padding: 17px 0;
+        }
+        h1 {
+          font-size: 22px;
+        }
+        .compare {
+          grid-template-columns: 1fr;
+          gap: 4px;
+        }
+        .portrait {
+          grid-template-columns: 1fr 1fr;
+          gap: 8px;
+        }
+        .tags {
+          margin: 6px 0;
+          gap: 6px;
+          font-size: 12px;
+        }
+        .controls,
+        section {
+          gap: 8px;
+        }
+        button,
+        select {
+          padding: 4px 9px;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <em>VIDEO RSI / PAIRED REPLAY</em>
+        <h1>同一镜头，两种排版</h1>
+      </div>
+      <section>
+        <select id="clip" aria-label="选择镜头"></select
+        ><select id="mode" aria-label="比较方法">
+          <option value="automatic">自动复用</option>
+          <option value="fixed">固定避让</option>
+          <option value="supplied">指定经验</option>
+        </select>
+      </section>
+    </header>
+    <div class="compare" id="pair">
+      <article>
+        <div class="tags">
+          <h2>A　模型原稿</h2>
+          <span id="atxt"></span>
+        </div>
+        <video id="a" preload="auto" playsinline aria-label="原稿视频"></video>
+      </article>
+      <article>
+        <div class="tags">
+          <h2 id="arm">B　自动复用</h2>
+          <span id="btxt"></span>
+        </div>
+        <video id="b" muted preload="auto" playsinline aria-label="修订视频"></video>
+      </article>
+    </div>
+    <div class="controls">
+      <button id="prev" aria-label="上一条">←</button><button id="play" class="primary">同步播放</button
+      ><button id="next" aria-label="下一条">→</button> <output id="time">02.65</output
+      ><input type="range" id="bar" min="0" max="4.965" step=".001" value="2.65" aria-label="同步定位" /><label
+        ><input id="sound" type="checkbox" checked /> 声音</label
+      >
+    </div>
+    <footer>
+      <strong id="summary"></strong>
+      <p>
+        两版共用同一次模型输出、动效和音轨。相交帧按绘制后的两层像素范围计算。标题进入字幕预留区但没有碰到字幕框时，仍可能需要移动。
+      </p>
+      <p>
+        本地 Qwen2.5 1.5B 仅选择初始边距和漂移。24 份原稿中有 10 份满足预留要求。固定避让和自动复用均为 24
+        份。这里没有测观众偏好。
+      </p>
+    </footer>
+    <script>
+      const rows = /* DATA */ []
+      const $ = (id) => document.getElementById(id)
+      const a = $('a'),
+        b = $('b')
+      const seek = (x) => {
+        a.currentTime = x
+        b.currentTime = x
+        $('bar').value = x
+        $('time').textContent = x.toFixed(2).padStart(5, '0')
+      }
+      function stop() {
+        a.pause()
+        b.pause()
+        $('play').textContent = '同步播放'
+      }
+      function choose(i) {
+        stop()
+        i = (i + rows.length) % rows.length
+        $('clip').value = i
+        const s = rows[i],
+          right = s[$('mode').value]
+        $('arm').textContent = 'B　' + $('mode').selectedOptions[0].textContent
+        $('pair').classList.toggle('portrait', s.ratio === '9:16')
+        $('atxt').textContent = '相交 ' + s.baseline.overlap + ' 帧'
+        $('btxt').textContent = '相交 ' + right.overlap + ' 帧'
+        $('summary').textContent =
+          s.name +
+          '　' +
+          s.ratio +
+          '　' +
+          (right.shift ? (right.shift < 0 ? '上移 ' : '下移 ') + Math.abs(right.shift) + ' px' : '未移动')
+        a.src = s.baseline.file
+        b.src = right.file
+        for (const v of [a, b]) {
+          v.onloadedmetadata = () => {
+            v.currentTime = 2.65
+          }
+          v.load()
+        }
+        $('bar').value = 2.65
+        $('time').textContent = '02.65'
+      }
+      async function play() {
+        if (!a.paused) {
+          stop()
+          return
+        }
+        if (a.ended || a.currentTime >= 4.95 || Math.abs(a.currentTime - 2.65) < 0.02) seek(0)
+        else b.currentTime = a.currentTime
+        try {
+          await Promise.all([a.play(), b.play()])
+          $('play').textContent = '暂停'
+        } catch {
+          stop()
+          $('summary').textContent = '请在支持 H.264 的浏览器打开此页，或直接播放目录内的 MP4。'
+        }
+      }
+      rows.forEach((x, i) =>
+        $('clip').add(new Option(String(i + 1).padStart(2, '0') + '　' + x.name + '　' + x.ratio, i)),
+      )
+      a.ontimeupdate = () => {
+        if (!a.paused && Math.abs(a.currentTime - b.currentTime) > 0.08) b.currentTime = a.currentTime
+        $('bar').value = a.currentTime
+        $('time').textContent = a.currentTime.toFixed(2).padStart(5, '0')
+      }
+      a.onended = stop
+      $('bar').oninput = () => {
+        stop()
+        seek(+$('bar').value)
+      }
+      $('play').onclick = play
+      $('prev').onclick = () => choose(+$('clip').value - 1)
+      $('next').onclick = () => choose(+$('clip').value + 1)
+      $('sound').onchange = () => {
+        a.muted = !$('sound').checked
+      }
+      $('clip').onchange = $('mode').onchange = () => choose(+$('clip').value)
+      if (rows.length) choose(0)
+    </script>
+  </body>
+</html>
